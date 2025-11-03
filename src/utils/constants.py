@@ -1,0 +1,6 @@
+USER_TOKEN = "<|user|>"
+ASSISTANT_TOKEN = "<|assistant|>"
+EOT_TOKEN = "<|eot|>"
+PAD_TOKEN = "<|pad|>"
+
+SPECIAL_TOKENS = [USER_TOKEN, ASSISTANT_TOKEN, EOT_TOKEN, PAD_TOKEN]

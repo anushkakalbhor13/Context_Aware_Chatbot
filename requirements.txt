@@ -1,0 +1,11 @@
+torch
+transformers>=4.44.2
+datasets>=2.19.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+tqdm>=4.66.0
+accelerate>=0.34.0
+PyYAML>=6.0.2
+numpy>=1.26.0
+requests>=2.31.0
